@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+    <meta name="theme-color" content="#ff3b30">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Color Display">
+    <title>Color Display</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main id="app" class="app app--red">
+      <div class="color-stage" aria-hidden="true">
+        <div class="color-stage__glow"></div>
+        <div class="color-stage__grid"></div>
+      </div>
+
+      <header id="controlBar" class="control-bar" aria-label="Controls">
+        <div class="control-bar__left">
+          <div class="eyebrow">Touch to show controls</div>
+          <h1>Color Display</h1>
+          <p id="statusText">Cycling red, green, and blue every 3 seconds.</p>
+        </div>
+
+        <div class="control-bar__right">
+          <label class="field" for="secondsInput">
+            <span>Seconds</span>
+            <input id="secondsInput" type="number" inputmode="numeric" min="1" max="600" step="1" value="3">
+          </label>
+
+          <button id="toggleButton" class="button" type="button">Pause</button>
+        </div>
+      </header>
+
+      <section id="hintCard" class="hint-card" aria-live="polite">
+        <p>For true full screen on iPad, open this in Safari and choose <strong>Add to Home Screen</strong>.</p>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

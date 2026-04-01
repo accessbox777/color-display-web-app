@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title>Color Display</title>
+  <defs>
+    <linearGradient id="screen" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b30"/>
+      <stop offset="50%" stop-color="#30d158"/>
+      <stop offset="100%" stop-color="#0a84ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="#07090c"/>
+  <rect x="112" y="112" width="800" height="800" rx="168" fill="url(#screen)"/>
+  <rect x="212" y="212" width="600" height="600" rx="112" fill="none" opacity="0.28" stroke="#ffffff" stroke-width="28"/>
+</svg>
